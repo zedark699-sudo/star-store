@@ -1,2 +1,2 @@
-# SolChat-download
+# star-store
 Web site 
